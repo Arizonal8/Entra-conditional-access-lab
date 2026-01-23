@@ -1,0 +1,54 @@
+Azure Entra ID Project – Step-by-Step Procedure
+
+1. Sign in to the Azure Portal
+   - Go to https://portal.azure.com
+   - Log in using your Azure account
+
+2. Open Azure Entra ID
+   - In the search bar, type "Azure Entra ID"
+   - Click on Azure Entra ID from the results
+
+3. Create a New User
+   - Click on "Users"
+   - Select "New user"
+   - Choose "Create new user"
+   - Fill in the username and basic details
+   - Set a temporary password
+   - Click "Create"
+
+4. Invite an External User
+   - Go back to "Users"
+   - Click "New user"
+   - Select "Invite external user"
+   - Enter the external user’s email address
+   - Add a short message (optional)
+   - Click "Invite"
+
+5. Create a Group
+   - In Azure Entra ID, click on "Groups"
+   - Select "New group"
+   - Choose Group type (Security)
+   - Enter a group name and description
+   - Set Membership type to "Assigned"
+
+6. Add Members to the Group
+   - While creating the group (or after), click "Members"
+   - Add the new internal user
+   - Add the invited external user
+
+7. Set Yourself as Group Owner
+   - Click on "Owners"
+   - Add your account as the owner
+   - Make sure you remain the group owner
+
+8. Review the Setup
+   - Confirm the group has:
+     - You as the Owner
+     - The new user as a Member
+     - The invited user as a Member
+
+9. Save and Finish
+   - Save all changes
+   - The project setup is now complete
+
+End of Procedure
